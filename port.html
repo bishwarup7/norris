@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- SEO -->
+    <meta name="description" content="Personal Portfolio">
+    <meta name="keywords" content="developer, web designer, digital marketing">
+
+    <title>Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-info">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">My Portfolio</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="port.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ser.html">Service</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search">
+                        <button class="btn btn-outline-success" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= INTRO ================= -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h1>Hello! I'm Max Verstappen</h1>
+                <p class="text-muted">Web Developer | Digital Marketer | Graphic Designer</p>
+                <p>
+                    Max Verstappen is a Formula One driver and multiple-time world champion. Passionate about coding,
+                    digital marketing, and design.
+                </p>
+                <a class="btn btn-primary me-2" href="#">My CV</a>
+                <a class="btn btn-outline-primary" href="contact.html">Contact</a>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <img src="/media/car3jpg.jpg" class="rounded-circle img-fluid" alt="Profile Image"
+                    style="max-height:300px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO / BIO ================= -->
+    <section class="container my-5">
+        <h2 class="text-center display-4 fw-bold mb-4">Portfolio</h2>
+
+        <!-- Personal Bio -->
+        <div class="card p-4 shadow-sm mb-4">
+            <h3 class="text-center mb-3">Personal Biography</h3>
+            <p><strong>Name:</strong> Max Verstappen</p>
+            <p><strong>Father:</strong> Max</p>
+            <p><strong>Mother:</strong> Verstappen</p>
+            <p><strong>Address:</strong> Hasselt, Belgium</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Education -->
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm">
+                    <h4>Education</h4>
+                    <ul>
+                        <li>BSc in Computer Science & Engineering</li>
+                        <li>MSc in Computer Science & Engineering</li>
+                        <li>PGT in Cyber Security</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="col-md-6">
+                <div class="card p-4 shadow-sm">
+                    <h4>Skills</h4>
+
+                    <p class="mb-1">Python 25%</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-success" style="width:25%"></div>
+                    </div>
+
+                    <p class="mb-1">Digital Marketing 50%</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-info" style="width:50%"></div>
+                    </div>
+
+                    <p class="mb-1">Graphic Design 75%</p>
+                    <div class="progress mb-2">
+                        <div class="progress-bar bg-warning" style="width:75%"></div>
+                    </div>
+
+                    <p class="mb-1">Web Development 100%</p>
+                    <div class="progress">
+                        <div class="progress-bar bg-danger" style="width:100%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal Trigger Button (suitable place) -->
+        <div class="text-center mt-4">
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModalCenter">
+                View More Details
+            </button>
+        </div>
+    </section>
+
+    <!-- ================= MODAL ================= -->
+    <div class="modal fade" id="exampleModalCenter" tabindex="-1" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalCenterTitle">More About Me</h5>
+                    <img src="/media/gp.jpg" alt="Modal Image" style="width:50px; height:50px; margin-left:10px;">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>This modal can show more detailed information about your skills, portfolio projects, or training.
+                    </p>
+                    <ul>
+                        <li>Completed multiple web design projects</li>
+                        <li>Certified in Digital Marketing</li>
+                        <li>Participated in Cyber Security workshops</li>
+                        <li>Freelance Graphic Designer</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= TRAINING INFORMATION ================= -->
+    <section class="container my-5">
+        <h3 class="text-center mb-4">Training Information</h3>
+        <div class="table-responsive">
+            <table class="table table-striped table-success">
+                <thead class="table-dark">
+                    <tr>
+                        <th>SL</th>
+                        <th>Institute Name</th>
+                        <th>Department</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>IIST</td>
+                        <td>Web Design and Development</td>
+                        <td>5 months</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td>IIST</td>
+                        <td>Web Design and Development</td>
+                        <td>6 months</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">3</th>
+                        <td>IIST</td>
+                        <td>Web Design and Development</td>
+                        <td>2 months</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">4</th>
+                        <td>IIST</td>
+                        <td>Web Design and Development</td>
+                        <td>4 months</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ================= WORKING EXPERIENCE ================= -->
+    <section class="container my-5">
+        <h3 class="text-center mb-4">Working Experience</h3>
+        <div class="table-responsive">
+            <table class="table table-striped table-primary">
+                <thead class="table-dark">
+                    <tr>
+                        <th>SL</th>
+                        <th>Company</th>
+                        <th>Department</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>Neptune IT</td>
+                        <td>Web Design and Development</td>
+                        <td>3 months</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2</th>
+                        <td>Neptune IT</td>
+                        <td>Web Design and Development</td>
+                        <td>3 months</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-primary text-white text-center p-3">
+        &copy; 2026 Max | All rights reserved
+        <p id="date"></p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/cos.js"></script>
+
+</body>
+
+</html>

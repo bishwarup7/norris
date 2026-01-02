@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Personal Portfolio">
+    <meta name="keywords" content="developer, web designer, digital marketing">
+
+    <title>Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-info">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html">My Portfolio</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="port.html">Portfolio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ser.html">Service</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="search" placeholder="Search">
+                        <button class="btn btn-outline-success">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= INTRO ================= -->
+    <section class="container mt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h1>Hello! I'm Max Verstappen</h1>
+                <p class="text-muted">Web Developer | Digital Marketer | Graphic Designer</p>
+                <p>
+                    Max Verstappen is a Formula One driver and world champion.
+                </p>
+                <a href="#" class="btn btn-primary me-2">My CV</a>
+                <a href="contact.html" class="btn btn-outline-primary">Contact</a>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <img src="/media/car3jpg.jpg" class="rounded-circle img-fluid" alt="Profile Image"
+                    style="max-height:300px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT INFO ================= -->
+    <div class="container card shadow p-4 my-5 text-center">
+        <h4>Direct Communication</h4>
+        <p>📞 +8801725485258</p>
+        <p>✉️ max7@gmail.com</p>
+    </div>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <h2>Contact</h2>
+
+                <form id="contactForm" class="needs-validation" novalidate>
+                    <input type="text" class="form-control mb-3" placeholder="Full Name*" required>
+                    <input type="email" class="form-control mb-3" placeholder="Email*" required>
+                    <input type="tel" class="form-control mb-3" placeholder="Mobile Number*" required>
+                    <input type="file" class="form-control mb-3">
+                    <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+
+                    <button class="btn btn-primary" type="submit">Submit</button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <div class="ratio ratio-4x3">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.6175411575823!2d-73.98823932397248!3d40.748440471388065!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sbd!4v1767382534510!5m2!1sen!2sbd"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-primary text-white text-center p-3">
+        &copy; 2026 Max | All rights reserved
+        <p id="date"></p>
+    </footer>
+
+    <script src="/cos.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Form Validation -->
+    <script>
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function (e) {
+            if (!form.checkValidity()) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+            form.classList.add('was-validated');
+        });
+    </script>
+
+</body>
+
+</html>
